@@ -1,0 +1,36 @@
+# Pipeline outputs (re-created by running the notebook)
+de_project/
+data/landing/
+data/bronze/
+data/silver/
+data/gold/
+data/quarantine/
+data/logs/
+figures/
+
+# Large raw source files (download them with the notebook)
+*.xlsx
+*.zip
+*.parquet
+
+# Keep the small committed samples
+!data/sample/
+!data/sample/*
+
+# Secrets / credentials
+.env
+*.env
+secrets.json
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
